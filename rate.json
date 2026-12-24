@@ -1,7 +1,7 @@
 {
-  "rate": 7.15,
-  "date": "2026-12-17",
+  "rate": 7.21,
+  "date": "2026-12-24",
   "source": "Freddie Mac PMMS via FRED (MORTGAGE30US)",
   "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-  "fetched_at": "2026-12-17T21:36:24Z"
+  "fetched_at": "2026-12-24T22:18:17Z"
 }
